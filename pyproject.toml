@@ -4,14 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "clicktool"
-version = "1!0.0.1798138100"
+version = "1!0.0.1798138360"
 description = "Common functions for @click"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
 ]
 dependencies = [
     "click",
-    "icecream @ git+https://github.com/jakeogh/icecream@6698f13fa7a5d5f11ad41d5f718467d66a40332a",
+    "icecream @ git+https://github.com/jakeogh/icecream@076fb88c56b94067e3504141c8433c1232e64f12",
     "portagetool @ git+https://github.com/jakeogh/portagetool@98d237f5719bd947369f83a89f521e6622bec990",
 ]
 license = "ISC"
